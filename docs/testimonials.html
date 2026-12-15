@@ -1,99 +1,82 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sally's Smashers - index</title>
-    <link rel="icon" href="images/SallysSmashers-logo.png" />
-    <link rel="stylesheet" href="styles/site.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
 
-  <body>
-    <header>
-      <h1>
-        <img
-          src="images/SallysSmashers-logo.png"
-          alt="Logo of the company that is a mace."
-          height="40"
-        />
-        Sally's Smashers
-      </h1>
-      <h2>Best medieval weapons in Canada!</h2>
-      <h2 id="linkName">sallysmashers.com</h2>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sally's Smashers - testimonials</title>
+  <link rel="icon" href="images/SallysSmashers-logo.png" />
+  <link rel="stylesheet" href="styles/site.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <h1>
+      <img src="images/SallysSmashers-logo.png" alt="Logo of the company that is a mace." height="40" />
+      Sally's Smashers
+    </h1>
+    <h2>Best medieval weapons in Canada!</h2>
+    <h2 id="linkName">sallysmashers.com</h2>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="store.html">Store</a></li>
+      <li><a href="tours.html">Tours</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li class="removeWhenSmall"><a href="rates.html">Rates</a></li>
+      <li class="removeWhenSmall"><a href="hours.html">Hours</a></li>
+      <li><a href="meet-us.html">Meet the Team</a></li>
+      <li class="removeWhenSmall">
+        <a href="contact-us.html">Contact us</a>
+      </li>
+      <li class="removeWhenSmall">
+        <a href="related-websites.html">Related Websites</a>
+      </li>
+      <li class="removeWhenSmall">
+        <a href="testimonials.html">Testimonials</a>
+      </li>
+    </ul>
+  </nav>
+  <main id="wrapper">
+    <section>
+      <h2>What do others say?</h2>
+    </section>
+    <section class="centerContent">
+      <video controls poster="images/thumbnailTestimonials.png">
+        <source src="multimedia/SallyVideoProject.mp4" type="video/mp4" />
+        <source src="multimedia/SallyVideoProject.oggtheora.ogv" type="video/ogg" />
+        <source src="multimedia/SallyVideoProject.webmsd.webm" type="video/webm" />
+      </video>
+    </section>
+    <section class="halfSize containsStar">
+      <img src="images/five-stars.png" height="100" alt="five gold stars" class="stars" />
+      <p>
+        "This company produces the best swords I've ever seen! After buying
+        from Sally's I cannot buy anything from anywhere else, they're put
+        to shame.""
+      </p>
+      <h3 class="halfSizeText">-Name Nameson from Missisipi</h3>
+    </section>
+    <section class="halfSize containsStar">
+      <img src="images/five-stars.png" height="100" alt="five gold stars" class="stars" />
+      <p>
+        "Sally's smashers gives the best tours that I've been to. I was blown
+        away by how interesting they were. I would go again in a heartbeat
+        if offered.""
+      </p>
+      <h3 class="halfSizeText">-Juice Beetle from Denver</h3>
+    </section>
+  </main>
+  <footer>
     <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="store.html">Store</a></li>
-        <li><a href="tours.html">Tours</a></li>
-        <li><a href="order.html">Order</a></li>
-        <li><a href="booking.html">Booking</a></li>
-        <li class="removeWhenSmall"><a href="rates.html">Rates</a></li>
-        <li class="removeWhenSmall"><a href="hours.html">Hours</a></li>
-        <li><a href="meet-us.html">Meet the Team</a></li>
-        <li class="removeWhenSmall">
-          <a href="contact-us.html">Contact us</a>
-        </li>
-        <li class="removeWhenSmall">
-          <a href="related-websites.html">Related Websites</a>
-        </li>
-        <li class="removeWhenSmall">
-          <a href="testimonials.html">Testimonials</a>
-        </li>
-      </ul>
-    </nav>
-    <main id="wrapper">
-      <section class="centerContent">
-        <video controls poster="images/thumbnailTestimonials.png">
-          <source src="multimedia/SallyVideoProject.mp4" type="video/mp4" />
-          <source
-            src="multimedia/SallyVideoProject.oggtheora.ogv"
-            type="video/ogg"
-          />
-          <source
-            src="multimedia/SallyVideoProject.webmsd.webm"
-            type="video/webm"
-          />
-        </video>
-      </section>
-      <section class="halfSize containsStar">
-          <img
-            src="images/five-stars.png"
-            height="100"
-            alt="five gold stars"
-            class="stars"
-          />
-          <p>
-            "This company produces the best swords I've ever seen! After buying
-            from Sally's I cannot buy anything from anywhere else, they're put
-            to shame.""
-          </p>
-          <h3 class="halfSizeText">-Name Nameson from Missisipi</h3>
-      </section>
-      <section class="halfSize containsStar"> 
-          <img
-            src="images/five-stars.png"
-            height="100"
-            alt="five gold stars"
-            class="stars"
-          />
-          <p>
-            "Sally's smashers gives the best tours that I've been to. I was blown
-            away by how interesting they were. I would go again in a heartbeat
-            if offered.""
-          </p>
-          <h3 class="halfSizeText">-Juice Beetle from Denver</h3>
-      </section>
-    </main>
-    <footer>
       <nav>
-        <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="store.html">Store</a></li>
@@ -108,42 +91,31 @@
           <li><a href="testimonials.html">Testimonials</a></li>
         </ul>
       </nav>
-      </nav>
-      <section class="sources">
-        <ul>
-          <li>
-            <a
-              href="https://pixabay.com/illustrations/five-stars-stars-feedback-review-7292866/"
-              target="_blank"
-              >image of five stars by kieutruongphoto at pixabay.com</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://pixabay.com/photos/fire-flames-fireplace-campfire-9877220/"
-              target="_blank"
-              >Image of fire by neelam279 from pixabay.com</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.istockphoto.com/photo/blacksmith-manually-forging-the-molten-metal-gm607898530-104247015?utm_source=pixabay&utm_medium=affiliate&utm_campaign=sponsored_image&utm_content=srp_topbanner_media&utm_term=forge"
-              target="_blank"
-              >Image of hammer and anvil by grafvision from istockphoto.com</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.istockphoto.com/photo/medieval-sword-gm177497814-21513585?utm_source=pixabay&utm_medium=affiliate&utm_campaign=sponsored_image&utm_content=srp_topbanner_media&utm_term=sword"
-              target="_blank"
-              >Image of sword by MikeyGen73 from istockphoto.com</a
-            >
-          </li>
-          <li>First testimonial by Joe Clovis Nyombayire</li>
-          <li>Second testimonial by Jeremy Desjardins</li>
-          <li>Third testimonial by Milo Herrell</li>
-        </ul>
-      </section>
-    </footer>
-  </body>
+    </nav>
+    <section class="sources">
+      <ul>
+        <li>
+          <a href="https://pixabay.com/illustrations/five-stars-stars-feedback-review-7292866/" target="_blank">image of
+            five stars by kieutruongphoto at pixabay.com</a>
+        </li>
+        <li>
+          <a href="https://pixabay.com/photos/fire-flames-fireplace-campfire-9877220/" target="_blank">Image of fire by
+            neelam279 from pixabay.com</a>
+        </li>
+        <li>
+          <a href="https://www.istockphoto.com/photo/blacksmith-manually-forging-the-molten-metal-gm607898530-104247015?utm_source=pixabay&utm_medium=affiliate&utm_campaign=sponsored_image&utm_content=srp_topbanner_media&utm_term=forge"
+            target="_blank">Image of hammer and anvil by grafvision from istockphoto.com</a>
+        </li>
+        <li>
+          <a href="https://www.istockphoto.com/photo/medieval-sword-gm177497814-21513585?utm_source=pixabay&utm_medium=affiliate&utm_campaign=sponsored_image&utm_content=srp_topbanner_media&utm_term=sword"
+            target="_blank">Image of sword by MikeyGen73 from istockphoto.com</a>
+        </li>
+        <li>First testimonial by Joe Clovis Nyombayire</li>
+        <li>Second testimonial by Jeremy Desjardins</li>
+        <li>Third testimonial by Milo Herrell</li>
+      </ul>
+    </section>
+  </footer>
+</body>
+
 </html>

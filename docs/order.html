@@ -1,122 +1,129 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sally's Smashers - index</title>
-    <link rel="icon" href="images/SallysSmashers-logo.png" />
-    <link rel="stylesheet" href="styles/site.css" />
-    <link rel="stylesheet" href="styles/forms.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
 
-  <body>
-    <header>
-      <h1>
-        <img
-          src="images/SallysSmashers-logo.png"
-          alt="Logo of the company that is a mace."
-          height="40"
-        />
-        Sally's Smashers
-      </h1>
-      <h2>Best medieval weapons in Canada!</h2>
-      <h2 id="linkName">sallysmashers.com</h2>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sally's Smashers - order</title>
+  <link rel="icon" href="images/SallysSmashers-logo.png" />
+  <link rel="stylesheet" href="styles/site.css" />
+  <link rel="stylesheet" href="styles/forms.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <h1>
+      <img src="images/SallysSmashers-logo.png" alt="Logo of the company that is a mace." height="40" />
+      Sally's Smashers
+    </h1>
+    <h2>Best medieval weapons in Canada!</h2>
+    <h2 id="linkName">sallysmashers.com</h2>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="store.html">Store</a></li>
+      <li><a href="tours.html">Tours</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li class="removeWhenSmall"><a href="rates.html">Rates</a></li>
+      <li class="removeWhenSmall"><a href="hours.html">Hours</a></li>
+      <li><a href="meet-us.html">Meet the Team</a></li>
+      <li class="removeWhenSmall">
+        <a href="contact-us.html">Contact us</a>
+      </li>
+      <li class="removeWhenSmall">
+        <a href="related-websites.html">Related Websites</a>
+      </li>
+      <li class="removeWhenSmall">
+        <a href="testimonials.html">Testimonials</a>
+      </li>
+    </ul>
+  </nav>
+  <main id="wrapper">
+    <section>
+      <h2>
+        Order now!
+      </h2>
+      <form method="get" action="#">
+        <label for="name">Name</label><input id="name" type="text" placeholder="Swanson, Joe" maxlength="30">
+        <label for="address">Address</label><input type="text" placeholder="1234, main street, Quebec, Canada"
+          id="address" maxlength="50">
+        <label for="email">Email</label><input type="email" placeholder="example@email.com" id="email" maxlength="30">
+        <label for="phoneNumber">Phone Number</label><input id="phoneNumber" type="text" placeholder="012 345 6589"
+          maxlength="12">
+        <fieldset class="twoColumnsGrid">
+          <legend>Order Choice</legend>
+          <div>
+            <input type="checkbox" id="dagger"><label for="dagger" class="boxLabel">Dagger</label><br>
+            <label class="boxLabel" for="nDagger">amount: </label><input type="number" id="nDagger" value="0" min="0"
+              max="10">
+          </div>
+          <div>
+            <input type="checkbox" id="sword"><label for="sword" class="boxLabel">Sword</label><br>
+            <label class="boxLabel" for="nSword">amount: </label><input type="number" id="nSword" value="0" min="0"
+              max="5">
+          </div>
+          <div>
+            <input type="checkbox" id="katana"><label for="katana" class="boxLabel">Katana</label><br>
+            <label class="boxLabel" for="nKatana">amount: </label><input type="number" id="nKatana" value="0" min="0"
+              max="5">
+          </div>
+          <div>
+            <input type="checkbox" id="mace"><label for="mace" class="boxLabel">Mace</label><br>
+            <label class="boxLabel" for="nMace">amount: </label><input type="number" id="nMace" value="0" min="0"
+              max="5">
+          </div>
+          <div>
+            <input type="checkbox" id="arrow"><label for="arrow" class="boxLabel">Arrow</label><br>
+            <label class="boxLabel" for="nArrow">amount: </label><input type="number" id="nArrow" value="0" min="0"
+              max="20">
+          </div>
+          <div>
+            <input type="checkbox" id="flail"><label for="flail" class="boxLabel">Flail</label><br>
+            <label class="boxLabel" for="nFlail">amount: </label><input type="number" id="nFlail" value="0" min="0"
+              max="5">
+          </div>
+        </fieldset>
+        <fieldset class="threeColumnsGrid">
+          <legend>Custom Sword Order Form</legend>
+          <label for="customName">Design Name</label><input type="text" maxlength="20"
+            placeholder="Edge of Anihilation!" id="customName">
+          <label for="nCustom">Amount</label><input type="number" max="5" min="0" value="0" id="nCustom">
+          <label for="length">Length (cm)</label><input type="number" max="100" min="1" id="length">
+          <label for="width">Blade Width (mm)</label><input type="number" id="width" min="1" max="50">
+          <label for="pommel">Pommel Design</label>
+          <select name="pommel" id="pommel">
+            <option value="Round">Round</option>
+            <option value="Gem">Gem</option>
+            <option value="Cross">Cross</option>
+            <option value="Empty">Empty</option>
+          </select>
+          <label for="hilt">Hilt Design</label>
+          <select id="hilt" name="hilt">
+            <option value="Cross">Cross</option>
+            <option value="Round">Round</option>
+            <option value="Cross">Cross</option>
+            <option value="Empty">Empty</option>
+          </select>
+          <label for="other">Other Information</label>
+          <textarea id="other" name="otherInfo" rows="4" cols="30"></textarea>
+        </fieldset>
+        <div><button type="reset">Clear</button> <button type="submit">Submit Order</button></div>
+        <div>
+          <p id="notice">You will recieve an email for the payment information and to confirm the order.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer>
     <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="store.html">Store</a></li>
-        <li><a href="tours.html">Tours</a></li>
-        <li><a href="order.html">Order</a></li>
-        <li><a href="booking.html">Booking</a></li>
-        <li class="removeWhenSmall"><a href="rates.html">Rates</a></li>
-        <li class="removeWhenSmall"><a href="hours.html">Hours</a></li>
-        <li><a href="meet-us.html">Meet the Team</a></li>
-        <li class="removeWhenSmall">
-          <a href="contact-us.html">Contact us</a>
-        </li>
-        <li class="removeWhenSmall">
-          <a href="related-websites.html">Related Websites</a>
-        </li>
-        <li class="removeWhenSmall">
-          <a href="testimonials.html">Testimonials</a>
-        </li>
-      </ul>
-    </nav>
-    <main id="wrapper">
-      <section>
-        <h2>
-            Order now!
-        </h2>
-        <form method="get" action="#">
-            <label for="name">Name</label><input id="name" type="text" placeholder="Swanson, Joe" maxlength="30">
-            <label for="address">Address</label><input type="text" placeholder="1234, main street, Quebec, Canada" id="address" maxlength="50">
-            <label for="email">Email</label><input type="email" placeholder="example@email.com" id="email" maxlength="30">
-            <label for="phoneNumber">Phone Number</label><input id="phoneNumber" type="text" placeholder="012 345 6589" maxlength="12">
-            <fieldset class="twoColumnsGrid">
-              <legend>Order Choice</legend>
-              <div>
-              <input type="checkbox" id="dagger"><label for="dagger" class="boxLabel">Dagger</label><br>
-              <label class="boxLabel" for="nDagger">amount: </label><input type="number" id="nDagger" value="0" min="0" max="10">
-              </div>
-              <div>
-              <input type="checkbox" id="sword"><label for="sword" class="boxLabel">Sword</label><br>
-              <label class="boxLabel" for="nSword">amount: </label><input type="number" id="nSword" value="0" min="0" max="5">
-              </div>
-              <div>
-              <input type="checkbox" id="katana"><label for="katana" class="boxLabel">Katana</label><br>
-              <label class="boxLabel" for="nKatana">amount: </label><input type="number" id="nKatana" value="0" min="0" max="5">
-              </div>
-              <div>
-              <input type="checkbox" id="mace"><label for="mace" class="boxLabel">Mace</label><br>
-              <label class="boxLabel" for="nMace">amount: </label><input type="number" id="nMace" value="0" min="0" max="5">
-              </div>
-              <div>
-              <input type="checkbox" id="arrow"><label for="arrow" class="boxLabel">Arrow</label><br>
-              <label class="boxLabel" for="nArrow">amount: </label><input type="number" id="nArrow" value="0" min="0" max="20">
-              </div>
-              <div>
-              <input type="checkbox" id="flail"><label for="flail" class="boxLabel">Flail</label><br>
-              <label class="boxLabel" for="nFlail">amount: </label><input type="number" id="nFlail" value="0" min="0" max="5">
-              </div>
-            </fieldset>
-            <fieldset class="threeColumnsGrid">
-              <legend>Custom Sword Order Form</legend>
-              <label for="customName">Design Name</label><input type="text" maxlength="20" placeholder="Edge of Anihilation!" id="customName">
-              <label for="nCustom">Amount</label><input type="number" max="5" min="0" value="0" id="nCustom">
-              <label for="length">Length (cm)</label><input type="number" max="100" min="1" id="length">
-              <label for="width">Blade Width (mm)</label><input type="number" id="width" min="1" max="50">
-              <label for="pommel">Pommel Design</label>
-              <select name="pommel" id="pommel">
-                <option value="Round">Round</option>
-                <option value="Gem">Gem</option>
-                <option value="Cross">Cross</option>
-                <option value="Empty">Empty</option>
-              </select>
-              <label for="hilt">Hilt Design</label>
-              <select id="hilt" name="hilt">
-                <option value="Cross">Cross</option>
-                <option value="Round">Round</option>
-                <option value="Cross">Cross</option>
-                <option value="Empty">Empty</option>
-              </select>
-              <label id="other">Other Information</label>
-              <textarea id="other" name="otherInfo" rows="4" cols="30"></textarea>
-            </fieldset>
-            <div><button type="reset">Clear</button> <button type="submit">Submit Order</button></div>
-            <div><p id="notice">You will recieve an email for the payment information and to confirm the order.</p></div>
-        </form>
-      </section>
-    </main>
-    <footer>
       <nav>
-        <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="store.html">Store</a></li>
@@ -131,12 +138,13 @@
           <li><a href="testimonials.html">Testimonials</a></li>
         </ul>
       </nav>
-      </nav>
-      <section class="sources">
-        <ul>
-          
-        </ul>
-      </section>
-    </footer>
-  </body>
+    </nav>
+    <section class="sources">
+      <ul>
+
+      </ul>
+    </section>
+  </footer>
+</body>
+
 </html>

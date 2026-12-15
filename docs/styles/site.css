@@ -3,27 +3,32 @@
   --textAndBorderColour: oklch(0.274 0.0342 262.66);
   --linkColour: oklch(0.6634 0.1343 267.81);
   --veryLightColour: oklch(96.953% 0.01675 236.904);
-  --veryLightAccentColour: oklch(0.8501 0.0342 262.66); 
+  --veryLightAccentColour: oklch(0.8501 0.0342 262.66);
   --lightBorderColour: oklch(0.6634 0.0343 267.81);
 }
 
-@media (prefers-color-scheme: dark){
-  :root{
+@media (prefers-color-scheme: dark) {
+  :root {
     --textBackgroundColour: oklch(0.274 0.0342 262.66);
     --textAndBorderColour: oklch(0.774 0.0342 262.66);
     --linkColour: oklch(0.6634 0.1343 267.81);
     --veryLightColour: oklch(0.6634 0.0343 267.81);
-    --veryLightAccentColour: oklch(0.8501 0.0342 262.66); 
+    --veryLightAccentColour: oklch(0.8501 0.0342 262.66);
     --lightBorderColour: oklch(96.953% 0.01675 236.904);
   }
-  input::placeholder{
+
+  input::placeholder {
     color: var(--textAndBorderColour);
   }
-  form{
-    button, input, textarea{
+
+  form {
+
+    button,
+    input,
+    textarea {
       color: var(--lightBorderColour);
     }
-}
+  }
 }
 
 body {
@@ -52,24 +57,24 @@ header {
     margin: 0;
   }
 
-  #linkName{
+  #linkName {
     font-size: 1em;
   }
 }
 
-.containsStar{
+.containsStar {
   position: relative;
   padding: 5px 5px 10px;
 }
 
-.stars{
-    border: none;
-    margin: 0;
-    padding: 0;
-    position: absolute;
-    inset-inline-end: -15px;
-    inset-block-end: -45px;
-  }
+.stars {
+  border: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  inset-inline-end: -15px;
+  inset-block-end: -45px;
+}
 
 nav {
   background-color: var(--textBackgroundColour);
@@ -102,7 +107,7 @@ main {
   border-radius: 20px;
   box-shadow: var(--textAndBorderColour) 10px 10px 20px;
 
-  ul{
+  ul {
     list-style-image: url("../images/arrow_icon.png");
     font-size: 1.3em;
   }
@@ -118,33 +123,34 @@ main {
     border-inline-start: 3px solid var(--lightBorderColour);
   }
 
-  > section {
+  >section {
     border: 5px solid var(--textAndBorderColour);
     background-color: var(--textBackgroundColour);
     margin: 10px;
     border-radius: 10px;
   }
 
-  img, video {
+  img,
+  video {
     margin: 10px;
     border: 5px solid var(--textAndBorderColour);
     border-radius: 5px;
   }
 
-  video{
-     width:60%;
+  video {
+    width: 60%;
   }
 
-  .centerContent{
+  .centerContent {
     display: grid;
     justify-items: center;
   }
 
-  #notice{
+  #notice {
     font-style: italic;
     border: none;
     font-size: 0.75em;
-}
+  }
 
   table {
     background-color: var(--textBackgroundColour);
@@ -153,16 +159,21 @@ main {
     border: 5px solid var(--textAndBorderColour);
     border-radius: 5px;
     border-collapse: collapse;
-    td, th{
+
+    td,
+    th {
       padding-inline: 10px;
     }
-    tr{
+
+    tr {
       border-block: solid 3px var(--textAndBorderColour);
-      &:nth-of-type(odd){
+
+      &:nth-of-type(odd) {
         background-color: var(--veryLightAccentColour);
       }
     }
-    &#bigTable{
+
+    &#bigTable {
       font-size: clamp(1vi, 2.5vi, 1.5em);
     }
   }
@@ -184,19 +195,19 @@ footer {
     ul {
       list-style-type: none;
     }
-    
+
     font-style: italic;
   }
 }
 
 a {
 
-  &[target="_blank"]{
+  &[target="_blank"] {
     background-image: url("../images/offsite_arrow.svg");
     background-repeat: no-repeat;
-		background-position: center right ;
-		background-size: 14px;
-		padding-inline-end: 30px;
+    background-position: center right;
+    background-size: 14px;
+    padding-inline-end: 30px;
   }
 
   color: var(--linkColour);
@@ -215,20 +226,22 @@ h2 {
   font-family: "PT serif", serif;
 }
 
-.halfSizeText{
+.halfSizeText {
   font-size: 0.80em;
   font-weight: normal;
 }
 
 @media (max-width: 768px) {
-   #wrapper{ 
+  #wrapper {
     section {
       display: grid;
     }
-    img, video{
+
+    img,
+    video {
       justify-self: center;
     }
-}
+  }
 }
 
 @media (min-width: 768px) {
@@ -241,11 +254,12 @@ h2 {
       }
     }
   }
+
   #wrapper {
     display: grid;
     grid-template-columns: 1fr 1fr;
 
-    > section {
+    >section {
       grid-column: span 2;
     }
 
@@ -253,6 +267,7 @@ h2 {
       grid-column: span 1;
     }
   }
+
   main {
     img {
       &.onLeft {
