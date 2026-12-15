@@ -1,0 +1,66 @@
+form{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-inline-start: 10px;
+    gap: 5px;
+
+    fieldset{
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+}
+
+input, select, textarea{
+    width: fit-content;
+    color: var(--textAndBorderColour);
+    background-color: var(--veryLightColour);
+    
+}
+
+button{
+    background-color: var(--veryLightColour);
+}
+
+label{
+    color: var(--textAndBorderColour);
+}
+
+#address{
+    width: 220px;
+}
+
+@media (min-width: 768px) {
+form{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+
+    & > div{
+        grid-column: 2;
+    }
+
+    input, fieldset, textarea{
+        grid-column: 2;
+    }
+    label{
+        grid-column: 1;
+        justify-self: right;
+    }
+
+    .twoColumnsGrid{
+        display: grid;
+        gap: 5px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .threeColumnsGrid{
+        display:grid;
+        gap: 5px;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    label:not(.boxLabel)::after{
+            content: ": ";
+            padding-inline-end: 4px;
+    }
+}
+}
